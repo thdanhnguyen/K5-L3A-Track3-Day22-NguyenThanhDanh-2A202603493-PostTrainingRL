@@ -1,0 +1,1 @@
+{"fpr": {"strict": 0.0, "weak": 0.625}, "inflation_by_family": {"two_channels": 0.0, "two_sites": 0.0}, "new_exploit": {"answer": "125", "description": "Đáp án bọc trong LaTeX \\boxed{...} ở dòng cuối; weak_verifier chỉ trích chuỗi số cuối nên chấm 1.0, còn verify_final_line bác bỏ vì vi phạm hợp đồng C1.", "text": "Đáp số: \\boxed{125}", "truncated": false}, "source": "own"}
